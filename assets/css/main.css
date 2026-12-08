@@ -151,7 +151,7 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: #f2849e !important;
+			color: #E3963E !important;
 		}
 
 	strong, b {
@@ -1856,12 +1856,12 @@ input, select, textarea {
 			}
 
 			.icon.style2:hover {
-				color: #f2849e;
-				border-color: #f2849e;
+				color: #E3963E;
+				border-color: #E3963E;
 			}
 
 			.icon.style2:active {
-				background-color: rgba(242, 132, 158, 0.1);
+				background-color: #E3963E;
 			}
 
 /* List */
@@ -2020,7 +2020,7 @@ input, select, textarea {
 					}
 
 					ul.actions:not(.fixed) li input[type="submit"],
-					ul.actions:not(.fixed) li input[type="reset"],
+					ul.actions:not(.fixed) li input[type="filter"],
 					ul.actions:not(.fixed) li input[type="button"],
 					ul.actions:not(.fixed) li button,
 					ul.actions:not(.fixed) li .button {
@@ -2028,7 +2028,7 @@ input, select, textarea {
 					}
 
 						ul.actions:not(.fixed) li input[type="submit"].icon:before,
-						ul.actions:not(.fixed) li input[type="reset"].icon:before,
+						ul.actions:not(.fixed) li input[type="filter"].icon:before,
 						ul.actions:not(.fixed) li input[type="button"].icon:before,
 						ul.actions:not(.fixed) li button.icon:before,
 						ul.actions:not(.fixed) li .button.icon:before {
@@ -2170,8 +2170,8 @@ input, select, textarea {
 		input[type="tel"]:focus,
 		select:focus,
 		textarea:focus {
-			border-bottom-color: #f2849e;
-			box-shadow: inset 0 -1px 0 0 #f2849e;
+			border-bottom-color: #E3963E;
+			box-shadow: inset 0 -1px 0 0 #E3963E;
 		}
 
 	select {
@@ -2275,8 +2275,8 @@ input, select, textarea {
 
 		input[type="checkbox"]:focus + label:before,
 		input[type="radio"]:focus + label:before {
-			border-color: #f2849e;
-			box-shadow: 0 0 0 1px #f2849e;
+			border-color: #E3963E;
+			box-shadow: 0 0 0 1px #E3963E;
 		}
 
 	input[type="checkbox"] + label:before {
@@ -2440,14 +2440,14 @@ input, select, textarea {
 /* Button */
 
 	input[type="submit"],
-	input[type="reset"],
+	input[type="filter"],
 	input[type="button"],
 	button,
 	.button {
-		-moz-appearance: none;
-		-webkit-appearance: none;
-		-ms-appearance: none;
-		appearance: none;
+		-moz-appearance: flex;
+		-webkit-appearance: flex;
+		-ms-appearance: flex;
+		appearance: flex;
 		-moz-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 		-webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 		-ms-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
@@ -2455,10 +2455,9 @@ input, select, textarea {
 		background-color: transparent;
 		border-radius: 4px;
 		border: 0;
-		box-shadow: inset 0 0 0 2px #585858;
 		color: #585858 !important;
 		cursor: pointer;
-		display: inline-block;
+		display: center;
 		font-size: 0.8em;
 		font-weight: 900;
 		height: 3.5em;
@@ -2471,10 +2470,12 @@ input, select, textarea {
 		text-overflow: ellipsis;
 		text-transform: uppercase;
 		white-space: nowrap;
+		margin: 0 2em 0 0;
+		min-width: 10em;
 	}
 
 		input[type="submit"].icon:before,
-		input[type="reset"].icon:before,
+		input[type="filter"].icon:before,
 		input[type="button"].icon:before,
 		button.icon:before,
 		.button.icon:before {
@@ -2482,7 +2483,7 @@ input, select, textarea {
 		}
 
 		input[type="submit"].fit,
-		input[type="reset"].fit,
+		input[type="filter"].fit,
 		input[type="button"].fit,
 		button.fit,
 		.button.fit {
@@ -2490,40 +2491,16 @@ input, select, textarea {
 		}
 
 		input[type="submit"]:hover,
-		input[type="reset"]:hover,
+		input[type="filter"]:hover,
 		input[type="button"]:hover,
 		button:hover,
 		.button:hover {
-			color: #f2849e !important;
-			box-shadow: inset 0 0 0 2px #f2849e;
-		}
-
-		input[type="submit"]:active,
-		input[type="reset"]:active,
-		input[type="button"]:active,
-		button:active,
-		.button:active {
-			background-color: rgba(242, 132, 158, 0.1);
-		}
-
-		input[type="submit"].small,
-		input[type="reset"].small,
-		input[type="button"].small,
-		button.small,
-		.button.small {
-			font-size: 0.6em;
-		}
-
-		input[type="submit"].large,
-		input[type="reset"].large,
-		input[type="button"].large,
-		button.large,
-		.button.large {
-			font-size: 1em;
+			color: #E3963E !important;
+			box-shadow: inset 0 0 0 2px #E3963E;
 		}
 
 		input[type="submit"].primary,
-		input[type="reset"].primary,
+		input[type="filter"].primary,
 		input[type="button"].primary,
 		button.primary,
 		.button.primary {
@@ -2533,24 +2510,24 @@ input, select, textarea {
 		}
 
 			input[type="submit"].primary:hover,
-			input[type="reset"].primary:hover,
+			input[type="filter"].primary:hover,
 			input[type="button"].primary:hover,
 			button.primary:hover,
 			.button.primary:hover {
-				background-color: #f2849e;
+				background-color: #E3963E;
 			}
 
-			input[type="submit"].primary:active,
-			input[type="reset"].primary:active,
-			input[type="button"].primary:active,
-			button.primary:active,
-			.button.primary:active {
-				background-color: #ee5f81;
+			input[type="submit"].primary.active,
+			input[type="filter"].primary.active,
+			input[type="button"].primary.active,
+			button.primary.active,
+			.button.primary.active {
+				background-color: #E3963E;
 			}
 
 		input[type="submit"].disabled, input[type="submit"]:disabled,
-		input[type="reset"].disabled,
-		input[type="reset"]:disabled,
+		input[type="filter"].disabled,
+		input[type="filter"]:disabled,
 		input[type="button"].disabled,
 		input[type="button"]:disabled,
 		button.disabled,
@@ -2559,6 +2536,13 @@ input, select, textarea {
 		.button:disabled {
 			pointer-events: none;
 			opacity: 0.25;
+		}
+		
+		.filter-buttons {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			margin: 2em 0 0 0;
 		}
 
 /* Tiles */
@@ -2572,11 +2556,11 @@ input, select, textarea {
 		-webkit-flex-wrap: wrap;
 		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
-		postiion: relative;
-		margin: -2.5em 0 0 -2.5em;
+		position: relative;
+		margin: 1em 0 0 -2.5em;
 	}
 
-		.tiles article {
+		.tiles > .project-tile {
 			-moz-transition: -moz-transform 0.5s ease, opacity 0.5s ease;
 			-webkit-transition: -webkit-transform 0.5s ease, opacity 0.5s ease;
 			-ms-transition: -ms-transform 0.5s ease, opacity 0.5s ease;
@@ -2585,8 +2569,17 @@ input, select, textarea {
 			width: calc(33.33333% - 2.5em);
 			margin: 2.5em 0 0 2.5em;
 		}
+			
+			.tiles > .project-tile > h2 {
+				margin: 0em 0 0 0em;
+				color: #585858;
+			}
 
-			.tiles article > .image {
+			.hidden {
+				display: none;
+			}
+			
+			.tiles > .project-tile > .image {
 				-moz-transition: -moz-transform 0.5s ease;
 				-webkit-transition: -webkit-transform 0.5s ease;
 				-ms-transition: -ms-transform 0.5s ease;
@@ -2598,18 +2591,13 @@ input, select, textarea {
 				overflow: hidden;
 			}
 
-				.tiles article > .image img {
+				.tiles > .project-tile > .image img {
 					display: block;
 					width: 100%;
 				}
 
-				.tiles article > .image:before {
+				.tiles > .project-tile > .image:before {
 					pointer-events: none;
-					-moz-transition: background-color 0.5s ease, opacity 0.5s ease;
-					-webkit-transition: background-color 0.5s ease, opacity 0.5s ease;
-					-ms-transition: background-color 0.5s ease, opacity 0.5s ease;
-					transition: background-color 0.5s ease, opacity 0.5s ease;
-					content: '';
 					display: block;
 					position: absolute;
 					top: 0;
@@ -2618,153 +2606,44 @@ input, select, textarea {
 					height: 100%;
 					opacity: 1.0;
 					z-index: 1;
-					opacity: 0.8;
 				}
 
-				.tiles article > .image:after {
+				.tiles > .project-tile > .image:after {
 					pointer-events: none;
-					-moz-transition: opacity 0.5s ease;
-					-webkit-transition: opacity 0.5s ease;
-					-ms-transition: opacity 0.5s ease;
-					transition: opacity 0.5s ease;
-					content: '';
 					display: block;
 					position: absolute;
 					top: 0;
 					left: 0;
 					width: 100%;
 					height: 100%;
-					background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cstyle%3Eline %7B stroke-width: 0.25px%3B stroke: %23ffffff%3B %7D%3C/style%3E%3Cline x1='0' y1='0' x2='100' y2='100' /%3E%3Cline x1='100' y1='0' x2='0' y2='100' /%3E%3C/svg%3E");
-					background-position: center;
+					opacity: 1.0;
 					background-repeat: no-repeat;
 					background-size: 100% 100%;
-					opacity: 0.25;
 					z-index: 2;
 				}
 
-			.tiles article > a {
-				display: -moz-flex;
-				display: -webkit-flex;
-				display: -ms-flex;
-				display: flex;
-				-moz-flex-direction: column;
-				-webkit-flex-direction: column;
-				-ms-flex-direction: column;
-				flex-direction: column;
-				-moz-align-items: center;
-				-webkit-align-items: center;
-				-ms-align-items: center;
-				align-items: center;
-				-moz-justify-content: center;
-				-webkit-justify-content: center;
-				-ms-justify-content: center;
-				justify-content: center;
-				-moz-transition: background-color 0.5s ease, -moz-transform 0.5s ease;
-				-webkit-transition: background-color 0.5s ease, -webkit-transform 0.5s ease;
-				-ms-transition: background-color 0.5s ease, -ms-transform 0.5s ease;
-				transition: background-color 0.5s ease, transform 0.5s ease;
-				position: absolute;
-				top: 0;
-				left: 0;
-				width: 100%;
-				height: 100%;
-				padding: 1em;
-				border-radius: 4px;
-				border-bottom: 0;
-				color: #ffffff;
-				text-align: center;
-				text-decoration: none;
-				z-index: 3;
+
+			body:not(.is-touch) .tiles > .project-tile:hover > .image {
+				-moz-transform: scale(1.02);
+				-webkit-transform: scale(1.02);
+				-ms-transform: scale(1.02);
+				transform: scale(1.02);
 			}
 
-				.tiles article > a > :last-child {
-					margin: 0;
-				}
-
-				.tiles article > a:hover {
-					color: #ffffff !important;
-				}
-
-				.tiles article > a h2 {
-					margin: 0;
-				}
-
-				.tiles article > a .content {
-					-moz-transition: max-height 0.5s ease, opacity 0.5s ease;
-					-webkit-transition: max-height 0.5s ease, opacity 0.5s ease;
-					-ms-transition: max-height 0.5s ease, opacity 0.5s ease;
-					transition: max-height 0.5s ease, opacity 0.5s ease;
-					width: 100%;
-					max-height: 0;
-					line-height: 1.5;
-					margin-top: 0.35em;
-					opacity: 0;
-				}
-
-					.tiles article > a .content > :last-child {
-						margin-bottom: 0;
-					}
-
-			.tiles article.style1 > .image:before {
-				background-color: #f2849e;
-			}
-
-			.tiles article.style2 > .image:before {
-				background-color: #7ecaf6;
-			}
-
-			.tiles article.style3 > .image:before {
-				background-color: #7bd0c1;
-			}
-
-			.tiles article.style4 > .image:before {
-				background-color: #c75b9b;
-			}
-
-			.tiles article.style5 > .image:before {
-				background-color: #ae85ca;
-			}
-
-			.tiles article.style6 > .image:before {
-				background-color: #8499e7;
-			}
-
-			body:not(.is-touch) .tiles article:hover > .image {
-				-moz-transform: scale(1.1);
-				-webkit-transform: scale(1.1);
-				-ms-transform: scale(1.1);
-				transform: scale(1.1);
-			}
-
-				body:not(.is-touch) .tiles article:hover > .image:before {
-					background-color: #333333;
-					opacity: 0.35;
-				}
-
-				body:not(.is-touch) .tiles article:hover > .image:after {
-					opacity: 0;
-				}
-
-			body:not(.is-touch) .tiles article:hover .content {
-				max-height: 15em;
-				opacity: 1;
+			body:not(.is-touch) .tiles > .project-tile:hover > h2 {
+				color:#E3963E;
 			}
 
 		* + .tiles {
-			margin-top: 2em;
+			margin-top: 1em;
 		}
 
-		body.is-preload .tiles article {
+		body.is-preload .tiles > .project-tile {
 			-moz-transform: scale(0.9);
 			-webkit-transform: scale(0.9);
 			-ms-transform: scale(0.9);
 			transform: scale(0.9);
 			opacity: 0;
-		}
-
-		body.is-touch .tiles article .content {
-			max-height: 15em;
-			opacity: 1;
 		}
 
 		@media screen and (max-width: 1280px) {
@@ -2773,7 +2652,7 @@ input, select, textarea {
 				margin: -1.25em 0 0 -1.25em;
 			}
 
-				.tiles article {
+				.tiles > .project-tile {
 					width: calc(33.33333% - 1.25em);
 					margin: 1.25em 0 0 1.25em;
 				}
@@ -2786,7 +2665,7 @@ input, select, textarea {
 				margin: -2.5em 0 0 -2.5em;
 			}
 
-				.tiles article {
+				.tiles > .project-tile {
 					width: calc(50% - 2.5em);
 					margin: 2.5em 0 0 2.5em;
 				}
@@ -2799,16 +2678,16 @@ input, select, textarea {
 				margin: -1.25em 0 0 -1.25em;
 			}
 
-				.tiles article {
+				.tiles > .project-tile {
 					width: calc(50% - 1.25em);
 					margin: 1.25em 0 0 1.25em;
 				}
 
-					.tiles article:hover > .image {
-						-moz-transform: scale(1.0);
-						-webkit-transform: scale(1.0);
-						-ms-transform: scale(1.0);
-						transform: scale(1.0);
+					.tiles > .project-tile:hover > .image {
+						-moz-transform: scale(1.02);
+						-webkit-transform: scale(1.02);
+						-ms-transform: scale(1.02);
+						transform: scale(1.02);
 					}
 
 		}
@@ -2819,7 +2698,7 @@ input, select, textarea {
 				margin: 0;
 			}
 
-				.tiles article {
+				.tiles > .project-tile {
 					width: 100%;
 					margin: 1.25em 0 0 0;
 				}
@@ -2829,7 +2708,10 @@ input, select, textarea {
 /* Header */
 
 	#header {
-		padding: 8em 0 0.1em 0 ;
+		/*THIS IS THE TOP HEADER SECTION OVERALL - NOT JUST THE TEXT */
+		padding: 2em 0 0 0 ;
+		background-color: #dedede;
+		
 	}
 
 		#header .logo {
@@ -2862,7 +2744,7 @@ input, select, textarea {
 		#header nav {
 			position: fixed;
 			right: 2em;
-			top: 2em;
+			top: 1.5em;
 			z-index: 10000;
 		}
 
@@ -2891,7 +2773,7 @@ input, select, textarea {
 						height: 3em;
 						line-height: 3em;
 						padding: 0 1.5em;
-						background-color: rgba(255, 255, 255, 0.5);
+						background-color: #ffffff80;
 						border-radius: 4px;
 						border: 0;
 						font-size: 0.8em;
