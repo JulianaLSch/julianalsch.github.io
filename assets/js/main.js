@@ -183,17 +183,27 @@
 			});
 
 	// Filter Buttons
-		const filterbuttons = document.querySelectorAll('.filter-btn');
-		const projecttiles = document.querySelectorAll('.project-tile');
+		const filterButtons = document.querySelectorAll('.filter-btn');
+		const projectTiles = document.querySelectorAll('.project-tile');
 
-		filterbuttons.forEach(button => {
+		filterButtons.forEach((button) => {
 			button.addEventListener('click', () => {
-				filterbuttons.forEach((btn) => {
+				filterButtons.forEach((btn) => {
 					btn.classList.remove('active');
 				});
 
 			button.classList.add('active');
+
+			const filterValue = button.dataset.filter;
+			console.log('Filter value:', filterValue); // Debugging line
+
+			projectTiles.forEach(tile => {
+				if(filterValue === 'all' || tile.classList.contains(filterValue)) {
+					tile.classList.remove('hidden');
+				} else {
+					tile.classList.add('hidden');
+				}
 			});
 		});
-
+	});
 })(jQuery);
