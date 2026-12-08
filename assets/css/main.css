@@ -2575,7 +2575,30 @@ input, select, textarea {
 		margin: 1em 0 0 0em;
 	}
 
+/* Gallery Container */
+	.gallery-container {
+		display: -moz-flex;
+		display: -webkit-flex;
+		display: -ms-flex;
+		display: flex;
+		-moz-flex-wrap: wrap;
+		-webkit-flex-wrap: wrap;
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+		position: relative;
+		margin: 1em 0 0 -2.5em;
+	}
 
+	.gallery-item {
+		-moz-transition: -moz-transform 0.5s ease, opacity 0.5s ease;
+		-webkit-transition: -webkit-transform 0.5s ease, opacity 0.5s ease;
+		-ms-transition: -ms-transform 0.5s ease, opacity 0.5s ease;
+		transition: transform 0.5s ease, opacity 0.5s ease;
+		position: relative;
+		width: calc(33.33333% - 2.5em);
+		margin: 2.5em 0 0 2.5em;
+	}
+	
 
 /* Tiles */
 
