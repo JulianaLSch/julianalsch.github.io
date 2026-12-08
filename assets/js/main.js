@@ -182,4 +182,18 @@
 
 			});
 
+	// Filter Buttons
+		const filterbuttons = document.querySelectorAll('.filter-btn');
+		const projecttiles = document.querySelectorAll('.project-tile');
+
+		filterbuttons.forEach(button => {
+			button.addEventListener('click', () => {
+				filterbuttons.forEach((btn) => {
+					btn.classList.remove('active');
+				});
+
+			button.classList.add('active');
+			});
+		});
+
 })(jQuery);

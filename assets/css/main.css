@@ -2439,6 +2439,7 @@ input, select, textarea {
 
 /* Button */
 
+	
 	input[type="submit"],
 	input[type="reset"],
 	input[type="button"],
@@ -2471,6 +2472,8 @@ input, select, textarea {
 		text-overflow: ellipsis;
 		text-transform: uppercase;
 		white-space: nowrap;
+		margin: 0 2em 0 0;
+		min-width: 10em;
 	}
 
 		input[type="submit"].icon:before,
@@ -2540,9 +2543,9 @@ input, select, textarea {
 				background-color: #E3963E;
 			}
 
-			input[type="submit"].primary:active,
-			input[type="reset"].primary:active,
-			input[type="button"].primary:active,
+			input[type="submit"].primary.active,
+			input[type="reset"].primary.active,
+			input[type="button"].primary.active,
 			button.primary:active,
 			.button.primary:active {
 				background-color: #E3963E;
@@ -2560,21 +2563,36 @@ input, select, textarea {
 			pointer-events: none;
 			opacity: 0.25;
 		}
+		
 
+		.filter-buttons {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			margin-bottom: 1em;
 
-/* Filter Buttons*/
-	.filter-buttons {
-		display: -moz-flex;
-		display: -webkit-flex;
-		display: -ms-flex;
-		display: flex;
-		-moz-justify-content: center;
-		-webkit-justify-content: center;
-		-ms-justify-content: center;
-		justify-content: center;
-		margin: 1em 0 0 0em;
-	}
+		}
 
+		.filter-btn {
+			background-color: transparent;
+			color: #585858 !important;
+			border: 1px solid transparent;
+			border-radius: 4px;
+			padding: 0.5em 1em;
+			margin: 0.25em;
+			cursor: pointer;
+			transition: background-color 0.3s ease, color 0.3s ease;
+		}
+		
+		.filter-btn.active {
+			background-color: #E3963E;
+			border: 1px solid transparent;
+			color: #ffffff !important;
+		}
+
+		.filter-btn:hover {
+			border: 1px solid #E3963E;
+		}
 
 /* Tiles */
 
@@ -2648,40 +2666,6 @@ input, select, textarea {
 					background-size: 100% 100%;
 					z-index: 2;
 				}
-
-			/*
-			.tiles article > h2 {
-				display: -moz-flex;
-				display: -webkit-flex;
-				display: -ms-flex;
-				display: flex;
-				-moz-flex-direction: column;
-				-webkit-flex-direction: column;
-				-ms-flex-direction: column;
-				flex-direction: column;
-				-moz-align-items: left;
-				-webkit-align-items: left;
-				-ms-align-items: left;
-				align-items: left;
-				-moz-justify-content: left;
-				-webkit-justify-content: left;
-				-ms-justify-content: left;
-				justify-content: left;
-				-moz-transition: -moz-transform 0.5s ease;
-				-webkit-transition: -webkit-transform 0.5s ease;
-				-ms-transition: -ms-transform 0.5s ease;
-				transition: transform 0.5s ease;
-				position: absolute;
-				top: 0;
-				left: 0;
-				width: 100%;
-				height: 100%;
-				padding: 0em;
-				border-radius: 0px;
-				border-bottom: 0;
-				z-index: 3;
-			}
-					*/
 
 			body:not(.is-touch) .tiles article:hover > .image {
 				-moz-transform: scale(1.02);
