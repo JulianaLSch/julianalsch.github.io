@@ -206,4 +206,46 @@
 			});
 		});
 	});
+
+	// Light Box
+	document.addEventListener("DOMContentLoaded", () => {
+    	// Create the lightbox container dynamically
+   		const lightbox = document.createElement("div");
+   		lightbox.id = "global-lightbox";
+    
+		const lightboxImg = document.createElement("img");
+		lightbox.appendChild(lightboxImg);
+		document.body.appendChild(lightbox);
+
+		// Select EVERY <img> tag on the page
+		const allImages = document.querySelectorAll("img");
+
+		allImages.forEach((img) => {
+			// Skip the image inside the lightbox itself
+			if (img === lightboxImg) return;
+
+		img.addEventListener("click", () => {
+			// Use a high-res data attribute if available, otherwise use standard src
+			lightboxImg.src = img.dataset.fullsrc || img.src;
+			lightbox.classList.add("active");
+		});
+    });
+
+    // Close lightbox when clicking anywhere on the dark overlay
+    lightbox.addEventListener("click", (e) => {
+		if (e.target !== lightboxImg) {
+        	lightbox.classList.remove("active");
+		}
+    });
+
+    // Optional: Close lightbox with the Escape key
+    document.addEventListener("keydown", (e) => {
+		if (e.key === "Escape") {
+			lightbox.classList.remove("active");
+		}
+    });
+  });
+
+
+
 })(jQuery);
