@@ -186,26 +186,36 @@
 		const filterButtons = document.querySelectorAll('.filter-btn');
 		const projectTiles = document.querySelectorAll('.project-tile');
 
-		filterButtons.forEach((button) => {
-			button.addEventListener('click', () => {
-				filterButtons.forEach((btn) => {
-					btn.classList.remove('active');
-				});
+		// 1. Reusable function to filter tiles
+		function filterProjects(filterValue) {
+		projectTiles.forEach((tile) => {
+			if (filterValue === 'all' || tile.classList.contains(filterValue)) {
+			tile.classList.remove('hidden');
+			} else {
+			tile.classList.add('hidden');
+			}
+		});
+		}
 
+		// 2. Run on page load for whichever button starts with the 'active' class
+		const initialActiveButton = document.querySelector('.filter-btn.active');
+		if (initialActiveButton) {
+		filterProjects(initialActiveButton.dataset.filter);
+		}
+
+		// 3. Handle button clicks
+		filterButtons.forEach((button) => {
+		button.addEventListener('click', () => {
+			filterButtons.forEach((btn) => {
+			btn.classList.remove('active');
+			});
 			button.classList.add('active');
 
 			const filterValue = button.dataset.filter;
 			console.log('Filter value:', filterValue); // Debugging line
-
-			projectTiles.forEach(tile => {
-				if(filterValue === 'all' || tile.classList.contains(filterValue)) {
-					tile.classList.remove('hidden');
-				} else {
-					tile.classList.add('hidden');
-				}
-			});
+			filterProjects(filterValue);
 		});
-	});
+		});
 
 	// Light Box
 	document.addEventListener("DOMContentLoaded", () => {
