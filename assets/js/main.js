@@ -228,16 +228,16 @@
 		document.body.appendChild(lightbox);
 
 		// Select EVERY <img> tag on the page
-		const allImages = document.querySelectorAll("img");
+		const allImages = document.querySelectorAll("img:not(header img)");
 
 		allImages.forEach((img) => {
 			// Skip the image inside the lightbox itself
 			if (img === lightboxImg) return;
 
-		img.addEventListener("click", () => {
-			// Use a high-res data attribute if available, otherwise use standard src
-			lightboxImg.src = img.dataset.fullsrc || img.src;
-			lightbox.classList.add("active");
+			img.addEventListener("click", () => {
+				// Use a high-res data attribute if available, otherwise use standard src
+				lightboxImg.src = img.dataset.fullsrc || img.src;
+				lightbox.classList.add("active");
 		});
     });
 
