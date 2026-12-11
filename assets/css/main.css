@@ -114,13 +114,37 @@ input, select, textarea {
 		}
 
 /* Type */
+	.atkinson-hyperlegible-regular {
+		font-family: "Atkinson Hyperlegible", sans-serif;
+		font-weight: 400;
+		font-style: normal;
+	}
+
+	.atkinson-hyperlegible-bold {
+		font-family: "Atkinson Hyperlegible", sans-serif;
+		font-weight: 700;
+		font-style: normal;
+	}
+
+	.atkinson-hyperlegible-regular-italic {
+		font-family: "Atkinson Hyperlegible", sans-serif;
+		font-weight: 400;
+		font-style: italic;
+	}
+
+	.atkinson-hyperlegible-bold-italic {
+		font-family: "Atkinson Hyperlegible", sans-serif;
+		font-weight: 700;
+		font-style: italic;
+	}
 
 	body, input, select, textarea {
-		color: #585858;
-		font-family: "Source Sans Pro", Helvetica, sans-serif;
+		color: #2b2b2b;
+		font-family: "Atkinson Hyperlegible", sans-serif;
 		font-size: 16pt;
 		font-weight: 300;
-		line-height: 1.75;
+		line-height: 1.3;
+		word-spacing: 0.03em;
 	}
 
 		@media screen and (max-width: 1680px) {
@@ -145,7 +169,7 @@ input, select, textarea {
 		-ms-transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		text-decoration: none;
-		color: #585858;
+		color: #2b2b2b;
 	}
 
 		a:hover {
@@ -162,7 +186,7 @@ input, select, textarea {
 	}
 
 	p {
-		margin: 0 0 2em 0;
+		margin: 0 0 1em 0;
 	}
 
 	h1 {
@@ -170,7 +194,7 @@ input, select, textarea {
 		font-weight: 700;
 		line-height: 1.3;
 		margin: 0 0 0.5em 0;
-		letter-spacing: -0.035em;
+		letter-spacing: 0.05em;
 	}
 
 		h1 a {
@@ -199,7 +223,7 @@ input, select, textarea {
 		line-height: 1.5;
 		margin: 0 0 2em 0;
 		text-transform: uppercase;
-		letter-spacing: 0.35em;
+		letter-spacing: 0.2em;
 	}
 
 		h2 a, h3 a, h4 a, h5 a, h6 a {
@@ -259,7 +283,7 @@ input, select, textarea {
 	}
 
 	blockquote {
-		border-left: solid 4px #c9c9c9;
+		border-left: solid 4px #2b2b2b;
 		font-style: italic;
 		margin: 0 0 2em 0;
 		padding: 0.5em 0 0.5em 2em;
@@ -268,7 +292,7 @@ input, select, textarea {
 	code {
 		background: rgba(144, 144, 144, 0.075);
 		border-radius: 4px;
-		border: solid 1px #c9c9c9;
+		border: solid 1px #2b2b2b;
 		font-family: "Courier New", monospace;
 		font-size: 0.9em;
 		margin: 0 0.25em;
@@ -354,7 +378,7 @@ input, select, textarea {
 			-ms-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, border-color 0.2s ease-in-out;
 			transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, border-color 0.2s ease-in-out;
 			background-color: transparent;
-			border: solid 1px #c9c9c9;
+			border: solid 1px #2b2b2b;
 			border-radius: 4px;
 			width: 2.65em;
 			height: 2.65em;
@@ -462,8 +486,8 @@ input, select, textarea {
 		justify-content: space-between;
 		align-items: center;
 		padding: 1em 10em 1em 10em;
-		background-color: #f4f4f4;
-		border-bottom: 1px solid #e5e7eb;
+		background-color: #f4f2ef;
+
 	}
 
 		/* Left Group: Logo + Stacked Text */
@@ -487,13 +511,13 @@ input, select, textarea {
 			.site-title {
 				font-size: xx-large;
 				font-weight: 700;
-				color: #000000;
+				color: #2b2b2b;
 				margin: 0em;
 			}
 
 			.site-subtitle {
 				font-size: large;
-				color: #6b7280;
+				color: #E3963E;
 				margin: 0em;
 			}
 
@@ -506,14 +530,9 @@ input, select, textarea {
 
 		.main-nav a {
 			text-decoration: none;
-			color: #374151;
 			font-weight: 500;
 			font-size: 1rem;
 			transition: color 0.2s ease;
-		}
-
-		.main-nav a:hover {
-			color: #2563eb;
 		}
 
 	@media (max-width: 1280px) {
@@ -573,7 +592,7 @@ input, select, textarea {
 		background-color: transparent;
 		border-radius: 4px;
 		border: 2px solid #c9c9c9;
-		color: #585858;
+		color: #2b2b2b;
 		cursor: pointer;
 		display: center;
 		font-size: 0.8em;
@@ -763,7 +782,7 @@ input, select, textarea {
 			
 			.tiles > .project-tile > a > h2 {
 				margin: 0em 0 0 0em;
-				color: #585858;
+				color: #2b2b2b;
 			}
 
 			.hidden {
@@ -1018,7 +1037,7 @@ input, select, textarea {
 	}
 
 	details {
-		border: 2px solid #ddd;
+		border: 2px solid #c9c9c9;
 		border-radius: 6px;
 		margin-bottom: 8px;
 		padding: 12px 16px;
@@ -1043,8 +1062,8 @@ input, select, textarea {
 		align-items: center;
 	}
 
-	summary > p {
-		margin: 0;
+	details > p {
+		margin: 0 0 1em 0;
 	}
 
 	summary::after {
@@ -1058,14 +1077,14 @@ input, select, textarea {
 
 	details[open] summary {
   		margin-bottom: 10px;
-  		border-bottom: 1px solid #eee;
+  		border-bottom: 1px solid #c9c9c9;
   		padding-bottom: 8px;
 	}
 
 /* Footer */
 	#footer {
 		padding: 1em 0 0em 0 ;
-		background-color: #f6f6f6;
+		background-color: #f4f2ef;
 	}
 
 		#footer > .inner {
@@ -1103,7 +1122,7 @@ input, select, textarea {
 				margin-top: 1em;
 				list-style: none;
 				font-size: 0.8em;
-				color: rgba(88, 88, 88, 0.5);
+				color: #2b2b2b;
 			}
 
 				#footer > .inner .copyright a {
@@ -1112,7 +1131,7 @@ input, select, textarea {
 
 				#footer > .inner .copyright li {
 					display: inline-block;
-					border-left: solid 1px rgba(88, 88, 88, 0.15);
+					border-left: solid 1px #2b2b2b;
 					line-height: 1;
 					padding: 0 0 0 1em;
 					margin: 0 0 0 1em;
@@ -1211,7 +1230,7 @@ input, select, textarea {
 		}
 
 	/* Make all images show a zoom cursor */
-		img:not(header img) {
+		img:not(header img, .icon img, .thumbnail img) {
  			cursor: zoom-in;
 		}
 
@@ -1224,7 +1243,7 @@ input, select, textarea {
 			left: 0;
 			width: 100vw;
 			height: 100vh;
-			background-color: rgba(0, 0, 0, 0.85);
+			background-color: #000000d9;
 			justify-content: center;
 			align-items: center;
 			cursor: zoom-out;
@@ -1239,7 +1258,7 @@ input, select, textarea {
 		#global-lightbox img {
 			max-width: 90%;
 			max-height: 90%;
-			box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+			box-shadow: 0 4px 20px #00000080;
 			border-radius: 4px;
 			cursor: default;
 		}

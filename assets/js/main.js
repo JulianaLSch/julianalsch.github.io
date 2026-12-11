@@ -227,8 +227,7 @@
 		lightbox.appendChild(lightboxImg);
 		document.body.appendChild(lightbox);
 
-		// Select EVERY <img> tag on the page
-		const allImages = document.querySelectorAll("img:not(header img)");
+		const allImages = document.querySelectorAll("img:not(header img, .thumbnail img)");
 
 		allImages.forEach((img) => {
 			// Skip the image inside the lightbox itself
