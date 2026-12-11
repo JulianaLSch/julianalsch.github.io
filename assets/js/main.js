@@ -186,24 +186,76 @@
 		const filterButtons = document.querySelectorAll('.filter-btn');
 		const projectTiles = document.querySelectorAll('.project-tile');
 
-		filterButtons.forEach((button) => {
-			button.addEventListener('click', () => {
-				filterButtons.forEach((btn) => {
-					btn.classList.remove('active');
-				});
+		// 1. Reusable function to filter tiles
+		function filterProjects(filterValue) {
+		projectTiles.forEach((tile) => {
+			if (filterValue === 'all' || tile.classList.contains(filterValue)) {
+			tile.classList.remove('hidden');
+			} else {
+			tile.classList.add('hidden');
+			}
+		});
+		}
 
+		// 2. Run on page load for whichever button starts with the 'active' class
+		const initialActiveButton = document.querySelector('.filter-btn.active');
+		if (initialActiveButton) {
+		filterProjects(initialActiveButton.dataset.filter);
+		}
+
+		// 3. Handle button clicks
+		filterButtons.forEach((button) => {
+		button.addEventListener('click', () => {
+			filterButtons.forEach((btn) => {
+			btn.classList.remove('active');
+			});
 			button.classList.add('active');
 
 			const filterValue = button.dataset.filter;
 			console.log('Filter value:', filterValue); // Debugging line
-
-			projectTiles.forEach(tile => {
-				if(filterValue === 'all' || tile.classList.contains(filterValue)) {
-					tile.classList.remove('hidden');
-				} else {
-					tile.classList.add('hidden');
-				}
-			});
+			filterProjects(filterValue);
 		});
-	});
+		});
+
+	// Light Box
+	document.addEventListener("DOMContentLoaded", () => {
+    	// Create the lightbox container dynamically
+   		const lightbox = document.createElement("div");
+   		lightbox.id = "global-lightbox";
+    
+		const lightboxImg = document.createElement("img");
+		lightbox.appendChild(lightboxImg);
+		document.body.appendChild(lightbox);
+
+		// Select EVERY <img> tag on the page
+		const allImages = document.querySelectorAll("img:not(header img)");
+
+		allImages.forEach((img) => {
+			// Skip the image inside the lightbox itself
+			if (img === lightboxImg) return;
+
+			img.addEventListener("click", () => {
+				// Use a high-res data attribute if available, otherwise use standard src
+				lightboxImg.src = img.dataset.fullsrc || img.src;
+				lightbox.classList.add("active");
+		});
+    });
+
+    // Close lightbox when clicking anywhere on the dark overlay
+    lightbox.addEventListener("click", (e) => {
+		if (e.target !== lightboxImg) {
+        	lightbox.classList.remove("active");
+		}
+    });
+
+    // Optional: Close lightbox with the Escape key
+    document.addEventListener("keydown", (e) => {
+		if (e.key === "Escape") {
+			lightbox.classList.remove("active");
+		}
+    });
+  });
+
+
+
 })(jQuery);
