@@ -746,6 +746,7 @@ input, select, textarea {
 				.content-split > .split1 {
 					width: 100%;
 					padding: 1em;
+					margin: -2em 0 2em 0;
 				}
 
 				.content-split > .split2 {
@@ -819,6 +820,7 @@ input, select, textarea {
 			padding: 1em;
 		}
 
+		/*
 		.tiles > .info-tile:hover {
 			border-color: #E3963E;
 		}
@@ -827,9 +829,12 @@ input, select, textarea {
 			color: #E3963E;
 		}
 
+
+		
 		.tiles > .info-tile:hover a {
 			color: #E3963E;
 		}
+		*/
 
 		.tiles > .info-tile > h2 {
 			min-height: 3em;
@@ -1257,7 +1262,7 @@ input, select, textarea {
 					display: inline-block;
 					border-left: solid 1px #2b2b2b;
 					line-height: 1;
-					padding: 0 0 0 1em;
+					padding: 0 1em 0 1em;
 					margin: 0 0 0 0em;
 				}
 
@@ -1300,15 +1305,8 @@ input, select, textarea {
 			.site-footer > .inner .copyright {
 				margin-top: 0em;
 				font-size: x-small;
+				
 			}
-
-				.site-footer > .inner .copyright li {
-					border-left: 0;
-					padding-left: 0;
-					margin: 0.75em 0 0 0;
-					display: block;
-					line-height: inherit;
-				}
 
 		}
 	
