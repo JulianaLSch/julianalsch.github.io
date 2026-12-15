@@ -807,6 +807,14 @@ input, select, textarea {
 			margin: 1em 1em 0 1em;
 		}
 
+		iframe.shorts {
+			width: calc(100% - 2em);
+  			aspect-ratio: 9 / 16;
+ 			object-fit: cover;	
+			border-radius: 4px;
+			margin: 1em 1em 0 1em;
+		}
+
 		.tiles > .gallery-tile-main {
 			display: flex;
   			flex-direction: row;
