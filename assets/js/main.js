@@ -187,7 +187,7 @@
 		const projectTiles = document.querySelectorAll('.project-tile');
 
 		// 1. Reusable function to filter tiles
-		function filterProjects(filterValue) {
+		function filterindex(filterValue) {
 		projectTiles.forEach((tile) => {
 			if (filterValue === 'all' || tile.classList.contains(filterValue)) {
 			tile.classList.remove('hidden');
@@ -200,7 +200,7 @@
 		// 2. Run on page load for whichever button starts with the 'active' class
 		const initialActiveButton = document.querySelector('.filter-btn.active');
 		if (initialActiveButton) {
-		filterProjects(initialActiveButton.dataset.filter);
+		filterindex(initialActiveButton.dataset.filter);
 		}
 
 		// 3. Handle button clicks
@@ -213,7 +213,7 @@
 
 			const filterValue = button.dataset.filter;
 			console.log('Filter value:', filterValue); // Debugging line
-			filterProjects(filterValue);
+			filterindex(filterValue);
 		});
 		});
 
