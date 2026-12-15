@@ -9,10 +9,7 @@ This website was created based on the template from HTML5 UP called Phantom.
 		AJ
 		aj@lkn.io | @ajlkn
 
-Credits:
-
-	Demo Images:
-		Unsplash (unsplash.com)
+Additional Credits:
 
 	Icons:
 		Font Awesome (fontawesome.io)
