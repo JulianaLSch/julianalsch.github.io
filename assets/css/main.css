@@ -793,6 +793,19 @@ input, select, textarea {
 				border-radius: 4px;
 			}
 
+			.tiles > .gallery-tile > .default > img {
+				width: 100%;
+ 				object-fit: cover;	
+				border-radius: 4px;
+			}
+
+		iframe.video {
+			width: calc(100% - 2em);
+  			aspect-ratio: 16 / 9;
+ 			object-fit: cover;	
+			border-radius: 4px;
+			margin: 1em 1em 0 1em;
+		}
 
 		.tiles > .gallery-tile-main {
 			display: flex;
