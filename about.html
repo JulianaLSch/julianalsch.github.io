@@ -43,7 +43,14 @@
 									<div class="split1">
 										<span class="image fit"><img src="images/Juliana.jpg" alt="" /></span>
 										<button href="https://drive.google.com/file/d/1sgjjKhc-rrnXCuziurbFIzX9ADfaDMcX/view?usp=sharing">See Resume</button>
-										<button href="mailto:julianalsch@gmail.com" >Email Me</button>
+										<button onclick="navigator.clipboard.writeText('julianalsch@gmail.com').then(()=>{this.textContent='Email copied!';setTimeout(()=>{this.textContent='Email Me'},2000)})">
+										Email Me
+										</button>
+										<!--	
+										<a href="https://mail.google.com/mail/?view=cm&to=julianalsch@gmail.com">Open in Gmail</a>
+										<a href="mailto:julianalsch@gmail.com">Open default client</a>
+										-->
+
 									</div>
 									<div class="split2">
 										<div class="block-divider"><h1>About Me</h1></div>
@@ -62,7 +69,7 @@
 							<section>
 								<h4>Let's Connect:</h4>
 								<ul class="icons">
-									<li><a href="mailto:julianalsch@gmail.com" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
+									<li><a onclick="this.parentElement.classList.toggle('open')" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
 									<li><a href="https://www.linkedin.com/in/julianasch" class="icon brands style2 fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
 								</ul>
 							</section>
