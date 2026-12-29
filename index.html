@@ -1,22 +1,18 @@
 <!DOCTYPE HTML>
-
 <html>
 	<head>
-		<title>Julianasdesign.com</title>
+		<title>Home</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<link rel="icon" type="image/png" href="images/logosimple.png">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
 		<!-- Wrapper -->
 			<div id="wrapper">
 
-					<header class="site-header">
+			<header class="site-header">
 						<!-- Left side: Logo + Title & Subtitle -->
 						<div class="brand-group">
 							<a href="index.html" class="logo-link">
@@ -43,16 +39,20 @@
 						<div class="inner">
 							
 							<!-- Filter Buttons -->
-							<div class="filter-buttons">
-								<button class="filter-btn active" data-filter="all">All</button>
-								<button class="filter-btn" data-filter="2d">2D Art</button>
-								<button class="filter-btn" data-filter="3d">3D Art</button>
-							</div>
+							<details class="filter">
+							<summary>Filter by category</summary>
+									<button class="filter-btn active" data-filter="all">All</button>
+									<button class="filter-btn" data-filter="2d">2D Art</button>
+									<button class="filter-btn" data-filter="3d">3D Art</button>
+									<button class="filter-btn" data-filter="mo-graph">Motion Graphics</button>
+									<button class="filter-btn" data-filter="prod-vis">Product Visualization</button>
+									<button class="filter-btn" data-filter="game-dev">Game Developement</button>
+							</details>
 
 							<!-- Project Tiles -->
 							<section class="tiles">
 
-								<div class="project-tile 3d prod-vis">
+								<div class="project-tile 3d prod-vis mo-graph">
 									<a href="hairpins.html">
 										<h2>Hair Pin Product</h2>
 										<span class="image thumbnail">
