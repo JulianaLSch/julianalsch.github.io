@@ -1006,7 +1006,7 @@ input, select, textarea {
 				}
 
 				.tiles > .info-tile {
-					width: calc(50% - 2em);
+					width: calc(33.33333% - 2em);
 					margin: 1em;
 				}
 
