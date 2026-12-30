@@ -141,7 +141,7 @@ input, select, textarea {
 	body, input, select, textarea {
 		color: #2b2b2b;
 		font-family: "Atkinson Hyperlegible", sans-serif;
-		font-size: 14pt;
+		font-size: 1em;
 		font-weight: 300;
 		line-height: 1.3;
 		word-spacing: 0.03em;
@@ -150,7 +150,7 @@ input, select, textarea {
 		@media screen and (max-width: 1680px) {
 
 			body, input, select, textarea {
-				font-size: 14pt;
+				font-size: 1em;
 			}
 
 		}
@@ -158,7 +158,7 @@ input, select, textarea {
 		@media screen and (max-width: 1280px) {
 
 			body, input, select, textarea {
-				font-size: 12pt;
+				font-size: 1em;
 			}
 
 		}
@@ -190,7 +190,7 @@ input, select, textarea {
 	}
 
 	h1 {
-		font-size: 2.75em;
+		font-size: 2em;
 		font-weight: 700;
 		line-height: 1.3;
 		margin: 0 0 0.5em 0;
@@ -219,11 +219,11 @@ input, select, textarea {
 		}
 
 	h2, h3, h4, h5, h6 {
-		font-weight: 900;
+		font-weight: 700;
 		line-height: 1.5;
 		margin: 0 0 2em 0;
 		text-transform: uppercase;
-		letter-spacing: 0.2em;
+		letter-spacing: 0.1em;
 	}
 
 		h2 a, h3 a, h4 a, h5 a, h6 a {
@@ -231,24 +231,24 @@ input, select, textarea {
 		}
 
 	h2 {
-		font-size: 1.1em;
+		font-size: 0.9em;
 	}
 
 	h3 {
-		font-size: 1em;
+		font-size: 0.8em;
 	}
 
 	h4 {
-		font-size: 0.8em;
+		font-size: 0.7em;
 		font-weight: 900;
 	}
 
 	h5 {
-		font-size: 0.8em;
+		font-size: 0.6em;
 	}
 
 	h6 {
-		font-size: 0.8em;
+		font-size: 0.5em;
 	}
 
 	@media screen and (max-width: 980px) {
@@ -262,11 +262,11 @@ input, select, textarea {
 	@media screen and (max-width: 736px) {
 
 		h2 {
-			font-size: 1em;
+			font-size: 0.8em;
 		}
 
 		h3 {
-			font-size: 0.8em;
+			font-size: 0.7em;
 		}
 
 	}
@@ -486,7 +486,7 @@ input, select, textarea {
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
-		padding: 1em 12em 1em 12em;
+		padding: 1em 16em 1em 16em;
 		margin-bottom: 2em;
 		background-color: #f4f2ef;
 
@@ -500,7 +500,7 @@ input, select, textarea {
 		}
 
 			.logo {
-				height: 80px;
+				height: 60px;
 				width: auto;
 				display: block;
 			}
@@ -541,7 +541,7 @@ input, select, textarea {
 		.site-header {
 			flex-direction: row;
 			gap: 1em;
-			padding: 1em 8em 1em 8em;
+			padding: 1em 4em 1em 4em;
 		}
 
 		.brand-group {
@@ -554,7 +554,7 @@ input, select, textarea {
 		.site-header {
 			flex-direction: row;
 			gap: 1em;
-			padding: 1em 6em 1em 6em;
+			padding: 1em 3em 1em 3em;
 		}
 
 		.brand-group {
@@ -1308,13 +1308,13 @@ input, select, textarea {
 		width: 100%;
 		max-width: 64em;
 		margin: 0 auto;
-		padding: 0 2.5em;
+		padding: 0 1em;
 	}
 
 		@media screen and (max-width: 736px) {
 
 			#wrapper > * > .inner {
-				padding: 0 1.25em;
+				padding: 0 1em;
 			}
 
 		}
